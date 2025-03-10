@@ -3,15 +3,17 @@
 ### Oefenopdrachten 
 Tijdens het maken van de oefenopdracht lukte het mij niet om de database te verbinden, maar na heel veel uitproberen was ik erachter gekomen dat ik nog geen ip adres had verbonden. Toen ik dat deed was het mij eindelijk gelukt.
 
-![week-3-error](https://github.com/user-attachments/assets/daa50095-9f5c-4855-bab1-84d58171b27e)
+![week-3-error](https://github.com/user-attachments/assets/64830125-338c-4e91-9d46-c64168d8f37a)
+
 
 ### Moodboard
 Deze week heb ik voor het conceptualiseren een moodboard gemaakt. Voor dit moodboard heb ik gekozen voor designs die een clean en betrouwbaar gevoel uitstralen. 
 
-![moodboard](https://github.com/user-attachments/assets/e7721430-c088-458d-8b23-4b8d1c45754c)
+![moodboard](https://github.com/user-attachments/assets/8076d3f1-2042-49cf-9f8c-19bf9edb4d6c)
+
 
 ### Lofi schermen
-![lofi-4](https://github.com/user-attachments/assets/1164f641-6da1-4a19-ba79-480ea41f323d)
+![lofi-4](https://github.com/user-attachments/assets/f11c4c2b-75ab-4051-acfd-f805f732f6dd)
 
 
 ## Week 4
@@ -19,14 +21,17 @@ Deze week had ik gekeken naar listJS, omdat het voor ons project echt heel handi
 
 Verder ben ik deze week verder gegaan met de wireframes en heb ik de wireframe voor de resultatenpagina uitgewerkt en heb ik de programma van eisen samengesteld.
 
-![lofi-5](https://github.com/user-attachments/assets/5b5cbe16-b37f-4d23-b24c-11e23f4abfb1)
+![lofi-5](https://github.com/user-attachments/assets/e906669e-b2a9-4f76-a867-7f0757ae6553)
+
 
 ### Resultaten scherm desktop 
-![mefi-1](https://github.com/user-attachments/assets/af8f139e-1bbe-4ced-8e88-6d8439d78533)
+![mefi-1](https://github.com/user-attachments/assets/800f04a1-19e7-4330-8810-7410d9a31954)
+
 
 Wij zijn nog bezig met het kiezen van de kleuren, maar ik wilde dat het thema blauw was met rode accenten. Ik vond toch dat blauw overeenkomt met reizen en betrouwbaarheid. Rood komt dan overeen met goedkoop en pakt snel de aandacht van de gebruiker. 
 
 ### Home scherm mobile
-![mefi-2](https://github.com/user-attachments/assets/ba1f92ad-ced3-4705-8a02-a5cc67792af0)
+![mefi-2](https://github.com/user-attachments/assets/1c945f1b-6e97-4913-b94e-ffd46e035e7a)
+
 
 wat is beter nav bar beneden of het boven houden maar dan een hamburgermenu?
