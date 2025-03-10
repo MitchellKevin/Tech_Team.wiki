@@ -1,0 +1,44 @@
+# conceptualiseren
+## week 3
+op het idee gekomen om een reis matching site maken voor studenten. 
+
+## week 5
+maken van de les opdracht de loader 
+![image](https://github.com/user-attachments/assets/0b90ab8c-bd39-435e-997c-656d34847998)
+
+eerst hebben we een color style gekozen maar we zitten nog te exprimenteren maar we weten dat we vertrouwen willen uiten aan de doelgroep zo ikhad gebruik gemaakt van de kleur blauw.
+![image](https://github.com/user-attachments/assets/1a924ae1-7946-4d0b-8b80-d3b051e2843a)
+
+
+lo fi schermen gemaakt voor de mobiel app
+
+![image](https://github.com/user-attachments/assets/6f4831d6-dd8b-4f26-ab7e-49b723897791)
+
+
+me fi schermen gemaakt voor de desktop
+
+![image](https://github.com/user-attachments/assets/4223f93d-1a17-4113-98c8-556b90c863f1)
+
+
+
+
+Competentie A. Oriënteren en begrijpen
+
+De product eisen dat ik heb onderzocht deze week is load bar en de vormgeving voor de gebruiker. 
+
+De techniek waar ik aan zat was het maken van een load bar van les opdrachten. Visual zat ik te schermen te vormgeven en daar onderling sparren met me team genoten welke goed waren. 
+
+Er is niet perse een oplossing uitgekomen meer een conclusie van opties dat gebruikt kan worden. 
+
+
+Competentie B. Verbeelden en conceptualiseren
+
+De belang dat ik heb verwerkt van eindgebruiker was in de vormgeving de benodigde onderdelen te verwerkt te hebben in vormgeving zoals profiel , Matching scherm en de view scherm 
+
+Competentie C. Prototypen en uitwerken
+
+Gekozen oplossing hebben we gewoon verwerkt op onze figma om met de eisen van onze gebruiker te hebben vormgegeven. 
+
+Onze team afspraken dat we gebruiken van een specifieke kleur,
+
+Kwa functionaliteit heb nog niks gedaan vanwege dat we het nog niet hebben gecodeerd. 
