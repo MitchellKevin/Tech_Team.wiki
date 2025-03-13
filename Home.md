@@ -86,3 +86,6 @@ Het platform moet visueel aantrekkelijk en motiverend zijn voor studenten(M)
 * Thuisadres
 * Foto’s van de reis
 * Chats
+
+### wireframes
+https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=BLNKrR1KTc5B25ri-1
