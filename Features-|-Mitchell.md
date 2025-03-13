@@ -66,3 +66,6 @@ Cursus volgen over cybersecurity:
 ![image](https://github.com/user-attachments/assets/8a5a34bb-d37c-4d30-97ac-d2befdfe2d0e)
 ![image](https://github.com/user-attachments/assets/1ea5adb6-8bac-4eb5-ba68-4dcd34c21a0e)
 [TryHackMe Summary.pdf](https://github.com/user-attachments/files/19159583/TryHackMe.Summary.pdf)
+
+
+![image](https://github.com/user-attachments/assets/22d12947-faa9-4cce-8aea-16fd5e0c3ecc)
