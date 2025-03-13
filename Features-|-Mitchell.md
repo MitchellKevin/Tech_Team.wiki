@@ -68,4 +68,35 @@ Cursus volgen over cybersecurity:
 [TryHackMe Summary.pdf](https://github.com/user-attachments/files/19159583/TryHackMe.Summary.pdf)
 
 
+
+# Week 5
+## Encryption
+Ik had opgezocht welke de beste encryption manieren waren. Dit waren de volgende die op kwamen:
+
+![image](https://github.com/user-attachments/assets/6617dc70-f8ca-49c1-9d59-140400149375)
+
+Ik koos voor AES(Advanced Encryption Standard) word ook wel gebruikt door de amerikaanse overheid, dus mijn gedachte was (oh) dit zal wel goed genoeg zijn als beveiliging. ->
+
+![image](https://github.com/user-attachments/assets/e08b03c7-32cc-4d97-8a67-65b07d0e894e)
+
+Wat goed werkte voor encryption, maar het probleem was dat hij elke keer anders was. Dit kwam doordat ik een random IV gebruikte. Toen ging ik verder zoeken en de enige manier om AES te gebruiken was door elke gebruiker dan een private IV mee tegeven. Het bleek dus dat AES dus niet bedoeld was voor password encryption. Ik koos dus uiteindelijk om voor het alternatief Hash mapping te gaan.
+
+![image](https://github.com/user-attachments/assets/e1f9fd70-4e83-4e5b-9a12-53bdb8103c50)
+![image](https://github.com/user-attachments/assets/de76e94e-7687-498f-a5b6-c824aada047f)
+![image](https://github.com/user-attachments/assets/89ef9212-8017-43b0-b9e3-41047996bf0c)
+
+## Log in
+Het volgende punt op de agenda was om in te loggen en te checken of het wachtwoord kloppen:
+
+![image](https://github.com/user-attachments/assets/d1168f14-8871-47e1-9abf-87a269eb8cfa)
+
+## Multer
+![image](https://github.com/user-attachments/assets/90bda85f-5d61-44e7-830d-b42cceb560ac)
+![image](https://github.com/user-attachments/assets/90890dca-6a6b-4bff-9c1b-3d9e2578f107)
+![image](https://github.com/user-attachments/assets/b2f760a4-0d22-4e03-9b8f-d9dd73b567da)
+
+
+
 ![image](https://github.com/user-attachments/assets/22d12947-faa9-4cce-8aea-16fd5e0c3ecc)
+
+
