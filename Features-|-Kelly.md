@@ -35,3 +35,25 @@ Wij zijn nog bezig met het kiezen van de kleuren, maar ik wilde dat het thema bl
 
 
 wat is beter nav bar beneden of het boven houden maar dan een hamburgermenu?
+
+
+### Week 5
+**Wireframes**
+
+Deze week heb ik de wireframes afgemaakt. We hebben uiteindelijk niet gekozen voor rode accenten, omdat we op dit moment besloten hebben om niet toe te voegen dat je op onze site ook tickets kan kopen. Om een meer consistente look te geven hebben we nu lichte en donkere kleuren blauw. 
+
+Ik zat heel erg met het idee dat we een unieke site moesten hebben, maar na het overleggen met het groepje hebben we toch een meer basic design gekozen. Want dat oogt ook fijn en is makkelijker te navigeren voor gebruikers. 
+![tech-w5-5](https://github.com/user-attachments/assets/7ec9861f-36a0-4563-957b-916ab1e4ac11)
+
+
+**Coderen**
+
+Tijdens het coderen was ik tegen een paar proberen gekomen zoals de javascript was niet goed gelinked aan mijn ejs, maar met hulp is het gelukt door ../ toe te voegen ervoor <script src="../static/script.js"></script>
+
+![tech-w5-4](https://github.com/user-attachments/assets/b2e61792-4334-4815-93f6-267a528c4920)
+
+Daarna ben ik deze week bezig geweest met de homepage van onze site en ik heb vooral wel moeite gehad met het grid, omdat ik er nooit eerder mee heb gewerkt. Het probleem zat dat het mij niet lukte om de images te kunnen aanroepen in mijn css waardoor de foto's niet goed in de div konden scalen. Ik heb dit kunnen fixen door deze [class^="cityCard"] img selector te gebruiken. 
+
+
+![tech-w5-6](https://github.com/user-attachments/assets/26b41db1-b1dc-4cfb-94a3-be31acd9c8a2)
+
