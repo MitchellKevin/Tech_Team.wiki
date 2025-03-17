@@ -68,6 +68,8 @@ dit is de pagina
 
 dit is de video wat ik nu kijk om het te fiksen voor de vragen lijst : 
 
+https://www.youtube.com/watch?v=PBcqGxrr9g8
+
 
 
 
