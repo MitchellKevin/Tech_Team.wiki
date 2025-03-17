@@ -103,6 +103,7 @@ https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-F8G0OCWETW.pdf
 
 Array van database gegevens:
 Ik wilde de data van de database in een array zetten, zodat we dit later konden aanroepen voor bij :id in de url
+
 ![image](https://github.com/user-attachments/assets/3367ed11-a130-48a6-aab7-ba10ddbc00a8)
 ![image](https://github.com/user-attachments/assets/17afd0dc-90c2-4dc3-9242-d5ddca312e5b)
 
