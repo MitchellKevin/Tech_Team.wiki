@@ -57,3 +57,6 @@ Daarna ben ik deze week bezig geweest met de homepage van onze site en ik heb vo
 
 ![tech-w5-6](https://github.com/user-attachments/assets/26b41db1-b1dc-4cfb-94a3-be31acd9c8a2)
 
+**feedback**
+* webkit of overflow x voor de scrollbar
+* een witte img div achter de button en dan position bottom right
