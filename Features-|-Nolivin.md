@@ -42,3 +42,29 @@ Gekozen oplossing hebben we gewoon verwerkt op onze figma om met de eisen van on
 Onze team afspraken dat we gebruiken van een specifieke kleur,
 
 Kwa functionaliteit heb nog niks gedaan vanwege dat we het nog niet hebben gecodeerd. 
+
+
+week 5
+
+concept gemaakt
+
+na onze feedback sessie in de merkt we dat we op onze idee nog niet helemaal iets hadden wat met matching te maken heeft na eve na denken kwam ik op het idee voor oplossing.
+
+![WhatsApp Image 2025-03-17 at 12 12 58](https://github.com/user-attachments/assets/194deb62-cf69-4f3b-85d6-e6ae0f0d1e58)
+
+na feedback van danny heb ik een duidelijke oplossing wat ik nog verder moet uitwerken.
+
+daarnaast was ook bezig met het maken van de prototype van deze twee schermen : 
+
+![image](https://github.com/user-attachments/assets/26767950-4073-467d-ba75-807593a6c75d)
+
+de detail scherm ging best volt maar de quiz/vragen lijst had ik best wat struggles ermee 
+
+
+dit is de pagina 
+
+![image](https://github.com/user-attachments/assets/22856a76-f1c0-4307-8b08-fe0af9b76393)
+
+
+
+
