@@ -29,11 +29,13 @@ me fi scherm
 ### API
 
 voor week 5 ben ik bezig geweest met de api ophalen daarvoor maakte we gebruik van de npm package node-fetch hiermee probeerde ik de api op te halen maar wat bleek is dat de node-fetch package niet werkte met deze rapidapi.
+
 ![image](https://github.com/user-attachments/assets/2bd70e81-37b3-42a2-8ba1-e1c338beaf62)
 ![image](https://github.com/user-attachments/assets/ca6b60e2-8056-48d6-aada-8becc9043e1b)
 
  uiteindelijk toen ik erachter kwam dat het de node-fetch was die niet werkte ben ik over gestapt naar axios na alles veranderen lukte dit wel en kwam al het nodige data naar de website.
 
 uiteindelijk ben ik nog bezig gewwest met experimenteren met de api waaruit bleek dat we maar een limiet van 10 api requests kunnen doen voor deze api en dat is voor ons veelste weinig.
+
 ![image](https://github.com/user-attachments/assets/ca5ff6eb-310b-4f28-9466-2268cd45c8a3)
 
