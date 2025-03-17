@@ -35,6 +35,8 @@ voor week 5 ben ik bezig geweest met de api ophalen daarvoor maakte we gebruik v
 
  uiteindelijk toen ik erachter kwam dat het de node-fetch was die niet werkte ben ik over gestapt naar axios na alles veranderen lukte dit wel en kwam al het nodige data naar de website.
 
+![image](https://github.com/user-attachments/assets/fdffd6af-d6ab-4766-92c9-39a86979184b)
+
 uiteindelijk ben ik nog bezig gewwest met experimenteren met de api waaruit bleek dat we maar een limiet van 10 api requests kunnen doen voor deze api en dat is voor ons veelste weinig.
 
 ![image](https://github.com/user-attachments/assets/ca5ff6eb-310b-4f28-9466-2268cd45c8a3)
