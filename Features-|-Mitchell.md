@@ -107,3 +107,9 @@ Ik wilde de data van de database in een array zetten, zodat we dit later konden 
 ![image](https://github.com/user-attachments/assets/3367ed11-a130-48a6-aab7-ba10ddbc00a8)
 ![image](https://github.com/user-attachments/assets/17afd0dc-90c2-4dc3-9242-d5ddca312e5b)
 
+Feedback:
+*JSON file is niet nodig vraag met de gebruikersnaam als de inlog correct geeft hij de id mee om in de url te kunnen plaatsen om de account pagina te openen
+
+*Opslaan dingen in de database te koppelen met de id van het reizen database
+
+*Session/coockie opzetten als je inlogt
