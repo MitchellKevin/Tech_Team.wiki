@@ -66,5 +66,8 @@ dit is de pagina
 ![image](https://github.com/user-attachments/assets/22856a76-f1c0-4307-8b08-fe0af9b76393)
 
 
+dit is de video wat ik nu kijk om het te fiksen voor de vragen lijst : 
+
+
 
 
