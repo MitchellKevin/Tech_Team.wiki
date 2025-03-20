@@ -2,15 +2,16 @@
 ## Variabelen bovenaan
 Houd declaraties van variabelen bovenaan hun scope. Dit voorkomt verwarring en zorgt voor een duidelijke structuur.
 
-## Gebruik apostrofs (')
+## Gebruik Aanhalingsteken (")
 
 Slecht
-`const bericht = "Hallo wereld!";
+`const bericht = 'Hallo wereld!';
 `
 
 Goed
-`const bericht = 'Hallo wereld!';
+`const bericht = "Hallo wereld!";
 `
+
 
 ## Naamgeving van variabelen (camelCase)
 Gebruik camelCase voor variabelen en functienamen.
