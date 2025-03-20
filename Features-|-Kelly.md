@@ -53,10 +53,17 @@ Tijdens het coderen was ik tegen een paar proberen gekomen zoals de javascript w
 ![tech-w5-4](https://github.com/user-attachments/assets/b2e61792-4334-4815-93f6-267a528c4920)
 
 Daarna ben ik deze week bezig geweest met de homepage van onze site en ik heb vooral wel moeite gehad met het grid, omdat ik er nooit eerder mee heb gewerkt. Het probleem zat dat het mij niet lukte om de images te kunnen aanroepen in mijn css waardoor de foto's niet goed in de div konden scalen. Ik heb dit kunnen fixen door deze [class^="cityCard"] img selector te gebruiken. 
-
+. 
 
 ![tech-w5-6](https://github.com/user-attachments/assets/26b41db1-b1dc-4cfb-94a3-be31acd9c8a2)
 
 **feedback**
 * webkit of overflow x voor de scrollbar
 * een witte img div achter de button en dan position bottom right
+
+### Week 6
+
+Deze week heb ik de button kunnen fixen en nu is het ook responsive. Dit heb ik gedaan door een svg van de witte shape erachter te maken en deze achter de button te plaatsen. Eerst was de hiërarchie van mijn html denk ik niet goed want de button nam steeds de hele container als de parent en niet alleen de div van de image, maar ik heb de html opnieuw geschreven en toen hij wel de image div als de parent.
+
+![tech-wk6-2](https://github.com/user-attachments/assets/0734c1d8-ec45-4992-85be-8fb765f97adb)
+![tech-wk6-1](https://github.com/user-attachments/assets/85b12371-68d3-4136-a651-f1bab5e199c3)
