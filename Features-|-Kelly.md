@@ -63,7 +63,21 @@ Daarna ben ik deze week bezig geweest met de homepage van onze site en ik heb vo
 
 ### Week 6
 
+**button van card**
+
 Deze week heb ik de button kunnen fixen en nu is het ook responsive. Dit heb ik gedaan door een svg van de witte shape erachter te maken en deze achter de button te plaatsen. Eerst was de hiërarchie van mijn html denk ik niet goed want de button nam steeds de hele container als de parent en niet alleen de div van de image, maar ik heb de html opnieuw geschreven en toen hij wel de image div als de parent.
 
 ![tech-wk6-2](https://github.com/user-attachments/assets/0734c1d8-ec45-4992-85be-8fb765f97adb)
 ![tech-wk6-1](https://github.com/user-attachments/assets/85b12371-68d3-4136-a651-f1bab5e199c3)
+
+**navigatie van mobile**
+
+Ik had eerst een hamburger menu gemaakt, maar ik was vergeten dat van het feedback dat we hadden gekregen was dat de meeste een voorkeur hadden voor een nav aan de onderkant. 
+
+![tech-wk6-3](https://github.com/user-attachments/assets/66ec47a3-a8a1-4436-81aa-0717d251c3f7)
+
+het lukte mij eerst niet en eerlijk gezegd kan ik niet meer herinneren wat ik heb gedaan om het te fixen.
+
+Na een tijdje uitproberen was het mij eindelijk gelukt en ik heb een media query gezet zodat als het kleiner is dan 425px is dan verplaatst de nav naar beneden en worden log in en sign in verandert naar profile en gids wordt ook weggehaald en er is een search balk toegevoegd in het midden.
+
+![tech-wk6-4](https://github.com/user-attachments/assets/1d2f10ce-1f90-4b73-8b7a-6e23788d6002)
