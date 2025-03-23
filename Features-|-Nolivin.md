@@ -71,5 +71,35 @@ dit is de video wat ik nu kijk om het te fiksen voor de vragen lijst :
 https://www.youtube.com/watch?v=PBcqGxrr9g8
 
 
+## week 6
+
+### in code 
+deze heb ik gezetten om mijn database te verbinden met met visual code.
+
+de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons.
+
+![image](https://github.com/user-attachments/assets/db0452e4-9763-445b-8992-2cb088a1c57b)
+
+### matching concept 
+
+De machting concept heb ik een simpel lofi vormgeven op fimga en ik ga alleen denk door met dit vanwege dat we niet zoveel tijd heb en dat ik bewust moet gaan kiezen waar ik me tijd het meest ga insteken. zo zal de komende  week veel daar aan zitten.
+
+
+![image](https://github.com/user-attachments/assets/a804dbf1-35fc-4d1b-8122-782b2cc12e6a)
+
+### de focus voor aankomende week 
+- de grid leggen voor me scherm's code
+- de matching concept in code prototype maken 
+- kwa vormving alle goed zetten 
+- animatie toevoegen aan de site 
+ 
+
+
+### feedback vragen
+- kan ik voor de matching concept maar 1 chat als voor beeld doen en 2 voorbeeld van mensen met de zelfde data of bestemming?
+- is het voor toegangelijk handig om de radio button te laten of gewoon een soort button te maken?
+
+
+
 
 
