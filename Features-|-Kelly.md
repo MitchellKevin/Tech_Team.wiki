@@ -81,3 +81,10 @@ het lukte mij eerst niet en eerlijk gezegd kan ik niet meer herinneren wat ik he
 Na een tijdje uitproberen was het mij eindelijk gelukt en ik heb een media query gezet zodat als het kleiner is dan 425px is dan verplaatst de nav naar beneden en worden log in en sign in verandert naar profile en gids wordt ook weggehaald en er is een search balk toegevoegd in het midden.
 
 ![tech-wk6-4](https://github.com/user-attachments/assets/1d2f10ce-1f90-4b73-8b7a-6e23788d6002)
+
+**quiz resultaat pagina**
+
+Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het op deze pagina wel te zien omdat de background hier blauw was. Dit was ook niet een svg die in in de html nog kon aanpassen. Na een tijdje zoeken online zag ik een css filter generator en heb ik in de css de foto van de witte achtergrond kunnen veranderen naar de juiste kleur blauw. 
+
+![tech-wk6-5](https://github.com/user-attachments/assets/809cb1c3-c28a-4ac4-b605-36cb8189efcc)
+![tech-wk6-6](https://github.com/user-attachments/assets/5a47316e-02fe-483d-b284-afd19fb7dca6)
