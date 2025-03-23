@@ -114,3 +114,9 @@ Feedback:
 * Opslaan dingen in de database te koppelen met de id van het reizen database
 
 * Session/coockie opzetten als je inlogt
+
+# Week 6
+## Sessions vs JWT
+![image](https://github.com/user-attachments/assets/9701a8b9-fdef-437a-898f-daaba5969cf3)
+![image](https://github.com/user-attachments/assets/8f653735-808a-42ce-ad12-09a39582bdb4)
+![image](https://github.com/user-attachments/assets/9c652e0f-9f2e-4b82-a033-aa3dadc17fdb)
