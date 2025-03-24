@@ -46,6 +46,21 @@ uiteindelijk ben ik nog bezig geweest met experimenteren met de api waaruit blee
 
 ## week 6
 
+### api converten van data naar json frontend
+
+voor de api wilden we deze informatie op de frontend tonen dus ben ik bezig geweest met de api callen en dan overzetten naar json en dat doorsturen naar de frontend dit deed ik doormiddel van json.stringify() en dan request ik de response.data dat de api all ophaalde in de console van vorige week.
+
+![image](https://github.com/user-attachments/assets/63939a02-f4e0-4955-bcee-0ebf15cfeab8)
+
+daarna wilden we de json data doorsturen naar de frontend en de locatie page dat doen we bij de app.get van de locatie daarmaken we een const variable aan dat noemen we dataString (vanwege dat het de data naar een string veranderd) en die haalt de api function op en daarna roepen we de datastring variable op in de res.render van de pagina.
+
+![image](https://github.com/user-attachments/assets/b70c43f2-457b-43f7-803f-885d5166a1e0)
+
+deze moet ook nog aangeroepen worden op de frontend pagina zelf dat doen we door de dataString variable aan te roepen dat deed ik doormiddel van <%- dataString -%> hiermee roepen we de dataString aan maar dat moet dan wel in een text element zoals <p> of <h1> deze data gebruikt dus een unescaped text maar vanwege dat het de api data aanroepen zal de gebruiker zelf geen code in onze website kunnen zetten, maar al zouden we een json bestand hebben in en dat overzetten in de database dan is het handig om het te verwisselen naar een escaped text door de <%- te veranderen naar <%= .
+
+![image](https://github.com/user-attachments/assets/d63a9ceb-f38e-4ad0-97aa-fd6cd406cbad)
+ 
+
 ### api overzetten naar json
 
 vanwege dat onze api maar 10 pull request geeft hebben we als groep besloten om deze api data to converten naar json zodat we de data altijd kunnen pullen zonder limiet.
