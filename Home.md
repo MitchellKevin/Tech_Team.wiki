@@ -91,10 +91,3 @@ Het platform moet visueel aantrekkelijk en motiverend zijn voor studenten(M)
 https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=BLNKrR1KTc5B25ri-1
 
 ![stylesheet](https://github.com/user-attachments/assets/f5b72bfd-20d1-4c6e-8066-2f676bf72712)
-
-# Week 7
-## Save integration with db
-![image](https://github.com/user-attachments/assets/a6fea7a8-8782-4ada-9c6f-9752ae883fba)
-![image](https://github.com/user-attachments/assets/b0cfc978-ad71-4c99-8269-6ba411348f7f)
-![image](https://github.com/user-attachments/assets/58556981-943a-45a2-b2e4-d3dde23778f2)
-
