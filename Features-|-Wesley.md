@@ -56,7 +56,7 @@ daarna wilden we de json data doorsturen naar de frontend en de locatie page dat
 
 ![image](https://github.com/user-attachments/assets/b70c43f2-457b-43f7-803f-885d5166a1e0)
 
-deze moet ook nog aangeroepen worden op de frontend pagina zelf dat doen we door de dataString variable aan te roepen dat deed ik doormiddel van <%- dataString -%> hiermee roepen we de dataString aan maar dat moet dan wel in een text element zoals <p> of <h1> deze data gebruikt dus een unescaped text maar vanwege dat het de api data aanroepen zal de gebruiker zelf geen code in onze website kunnen zetten, maar al zouden we een json bestand hebben in en dat overzetten in de database dan is het handig om het te verwisselen naar een escaped text door de <%- te veranderen naar <%= .
+deze moet ook nog aangeroepen worden op de frontend pagina zelf dat doen we door de dataString variable aan te roepen dat deed ik doormiddel van <%- dataString -%> hiermee roepen we de dataString aan maar dat moet dan wel in een text element zoals de p of h1 element deze data gebruikt dus een unescaped text maar vanwege dat het de api data aanroepen zal de gebruiker zelf geen code in onze website kunnen zetten, maar al zouden we een json bestand hebben in en dat overzetten in de database dan is het handig om het te verwisselen naar een escaped text door de <%- te veranderen naar <%= .
 
 ![image](https://github.com/user-attachments/assets/d63a9ceb-f38e-4ad0-97aa-fd6cd406cbad)
  
