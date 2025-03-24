@@ -92,3 +92,8 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 
 ![tech-wk6-5](https://github.com/user-attachments/assets/809cb1c3-c28a-4ac4-b605-36cb8189efcc)
 ![tech-wk6-6](https://github.com/user-attachments/assets/5a47316e-02fe-483d-b284-afd19fb7dca6)
+
+**feedback**
+
+* cursor bij hover veranderen
+* kleur van button aanpassen
