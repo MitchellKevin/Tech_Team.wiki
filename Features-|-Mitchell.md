@@ -120,3 +120,18 @@ Feedback:
 ![image](https://github.com/user-attachments/assets/9701a8b9-fdef-437a-898f-daaba5969cf3)
 ![image](https://github.com/user-attachments/assets/8f653735-808a-42ce-ad12-09a39582bdb4)
 ![image](https://github.com/user-attachments/assets/9c652e0f-9f2e-4b82-a033-aa3dadc17fdb)
+
+Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op client based te werken gezien we niet hoeven te scallen en dan maak ik het onnodig ingewikkelder.
+
+## ESLINT
+![image](https://github.com/user-attachments/assets/3a402b99-1743-4574-9ec1-ce66196b4cf1)
+
+## Minify
+![image](https://github.com/user-attachments/assets/e84faaac-e9a4-46eb-bd62-c148024db623)
+
+## Routing
+![image](https://github.com/user-attachments/assets/68b165aa-cafc-4514-a520-5b070aa4aba4)
+
+## To-Do
+1. Like/save integration
+2. Account CRUD
