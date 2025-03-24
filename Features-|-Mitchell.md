@@ -132,6 +132,14 @@ Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op
 ## Routing
 ![image](https://github.com/user-attachments/assets/68b165aa-cafc-4514-a520-5b070aa4aba4)
 
+## Search
+![image](https://github.com/user-attachments/assets/7e191172-fb03-47cd-b801-fd3e5026b226)
+![image](https://github.com/user-attachments/assets/5524c5b9-d084-4655-a798-31a4fdef5cee)
+![image](https://github.com/user-attachments/assets/bf674889-d412-44a8-904e-ec8a9eed4a0c)
+
+
+
+
 ## To-Do
 1. Like/save integration
 2. Account CRUD
