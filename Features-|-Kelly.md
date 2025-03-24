@@ -84,7 +84,7 @@ Na een tijdje uitproberen was het mij eindelijk gelukt en ik heb een media query
 
 **animatie**
 
-Ik heb ook button en scroll animations toegevoegd
+Ik heb ook button en scroll animations toegevoegd & hart klikbaar
 
 **quiz resultaat pagina**
 
