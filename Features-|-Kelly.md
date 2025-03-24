@@ -83,6 +83,7 @@ Na een tijdje uitproberen was het mij eindelijk gelukt en ik heb een media query
 ![tech-wk6-4](https://github.com/user-attachments/assets/1d2f10ce-1f90-4b73-8b7a-6e23788d6002)
 
 **animatie**
+
 Ik heb ook button en scroll animations toegevoegd
 
 **quiz resultaat pagina**
