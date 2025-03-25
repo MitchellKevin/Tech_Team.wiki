@@ -142,7 +142,8 @@ Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op
 ![image](https://github.com/user-attachments/assets/a6fea7a8-8782-4ada-9c6f-9752ae883fba)
 ![image](https://github.com/user-attachments/assets/b0cfc978-ad71-4c99-8269-6ba411348f7f)
 ![image](https://github.com/user-attachments/assets/58556981-943a-45a2-b2e4-d3dde23778f2)
-
+![image](https://github.com/user-attachments/assets/6ccd6428-e162-42a2-9592-c57b02fe4fc1)
+![image](https://github.com/user-attachments/assets/fd843cf0-3006-46a3-830d-99f7a3c24839)
 
 
 
