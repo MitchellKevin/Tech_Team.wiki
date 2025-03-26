@@ -97,3 +97,11 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 
 * cursor bij hover veranderen
 * kleur van button aanpassen
+
+### week 7
+
+![tech-wk7-1](https://github.com/user-attachments/assets/d8c81793-cae8-4390-ac71-cf0c35209578)
+
+Ik heb de button verandert naar wit en de achtergrond is nu een donkere kleur blauw. Ook ben ik begonnen met de zoekresultatenpagina en heb ik de zoekbalk en card veranderd naar een partial.
+
+![tech-wk7-2](https://github.com/user-attachments/assets/3cb79fd0-ade4-4e01-8476-258c873e30b3)
