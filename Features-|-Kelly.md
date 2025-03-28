@@ -102,9 +102,8 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 
 ![tech-wk7-1](https://github.com/user-attachments/assets/d8c81793-cae8-4390-ac71-cf0c35209578)
 
-Ik heb de button verandert naar wit en de achtergrond is nu een donkere kleur blauw. Ook ben ik begonnen met de zoekresultatenpagina en heb ik de zoekbalk en card veranderd naar een partial.
+Ik heb de button verandert naar wit en de achtergrond wilden we ook eerst naar een donker blauw veranderd, maar we hebben uiteindelijk gekozen om dit toch niet te doen na feedback van onze klasgenoten aangezien zij vonden dat een lichte blauw meer het gevoel geeft van reizen en vriendelijker oogt. Ook ben ik begonnen met de zoekresultatenpagina en heb ik de zoekbalk en card veranderd naar een partial.
 
-![tech-wk7-2](https://github.com/user-attachments/assets/3cb79fd0-ade4-4e01-8476-258c873e30b3)
 
 **log in & sign in form**
 
