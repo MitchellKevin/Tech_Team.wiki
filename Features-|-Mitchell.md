@@ -146,6 +146,11 @@ Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op
 ![image](https://github.com/user-attachments/assets/fd843cf0-3006-46a3-830d-99f7a3c24839)
 
 
+## Show matches
+![image](https://github.com/user-attachments/assets/aba3c910-0bb3-4be6-b4d6-2946dcf9b638)
+![image](https://github.com/user-attachments/assets/67b42124-c5d0-4ac1-b83f-5a538b2d8e24)
+![image](https://github.com/user-attachments/assets/f7c80d47-cdc3-47cf-9010-17a733c1220c)
+
 
 ## To-Do
 1. Like/save integration
