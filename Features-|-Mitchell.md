@@ -158,6 +158,7 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/8d145483-3fa7-4d4a-9033-f97b3610e248)
 ![image](https://github.com/user-attachments/assets/4faa0f5d-d69b-4529-a251-4c433b2fbd11)
 ![image](https://github.com/user-attachments/assets/7f4f1c0a-d5b2-46bc-b784-14b797e3f0e6)
+![image](https://github.com/user-attachments/assets/505e89f7-b6db-4d6d-8c15-c42cc1120b77)
 
 
 ## To-Do
