@@ -105,3 +105,10 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 Ik heb de button verandert naar wit en de achtergrond is nu een donkere kleur blauw. Ook ben ik begonnen met de zoekresultatenpagina en heb ik de zoekbalk en card veranderd naar een partial.
 
 ![tech-wk7-2](https://github.com/user-attachments/assets/3cb79fd0-ade4-4e01-8476-258c873e30b3)
+
+**log in & sign in form**
+
+Voor de log in form lukte het mij niet om de button beneden te krijgen. Eerst had ik geprobeerd om de button met position absolute te verplaatsen maar dan zou de width van de button niet hetzelfde zijn als de input. Verder lukte het mij niet om te positioneren met flex, maar ik heb dit uiteindelijk kunnen fixen door de div van het formulier 100vh te geven en de input & de button allebei een margin-top auto te geven.
+
+![tech-wk7-3](https://github.com/user-attachments/assets/84ea5470-490c-4c35-8af0-7ee0a979285e)
+![tech-wk7-4](https://github.com/user-attachments/assets/38e664ce-aa74-4933-ac16-51b5f90e62d5)
