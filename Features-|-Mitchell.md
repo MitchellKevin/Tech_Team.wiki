@@ -151,6 +151,9 @@ Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op
 ![image](https://github.com/user-attachments/assets/67b42124-c5d0-4ac1-b83f-5a538b2d8e24)
 ![image](https://github.com/user-attachments/assets/f7c80d47-cdc3-47cf-9010-17a733c1220c)
 
+Kan nu meerdere locatie matching zien
+![image](https://github.com/user-attachments/assets/5f2c6f87-656b-476e-b1a0-8483ffe2ac6c)
+
 
 ## To-Do
 1. Like/save integration
