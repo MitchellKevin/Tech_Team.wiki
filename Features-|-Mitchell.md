@@ -154,6 +154,8 @@ Ben uiteindelijk gegaan voor sessions, want voor dit is het nog niet nodig om op
 Kan nu meerdere locatie matching zien
 ![image](https://github.com/user-attachments/assets/5f2c6f87-656b-476e-b1a0-8483ffe2ac6c)
 
+Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
+![image](https://github.com/user-attachments/assets/8d145483-3fa7-4d4a-9033-f97b3610e248)
 
 ## To-Do
 1. Like/save integration
