@@ -104,6 +104,11 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 
 Ik heb de button verandert naar wit en de achtergrond wilden we ook eerst naar een donker blauw veranderd, maar we hebben uiteindelijk gekozen om dit toch niet te doen na feedback van onze klasgenoten aangezien zij vonden dat een lichte blauw meer het gevoel geeft van reizen en vriendelijker oogt. Ook ben ik begonnen met de zoekresultatenpagina en heb ik de zoekbalk en card veranderd naar een partial.
 
+**zoekpagina**
+
+![tech-wk7-5](https://github.com/user-attachments/assets/e1549986-1dcf-461c-ba2c-6072d093639a)
+
+
 
 **log in & sign in form**
 
