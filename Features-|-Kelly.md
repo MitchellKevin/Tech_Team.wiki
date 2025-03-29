@@ -116,3 +116,7 @@ Voor de log in form lukte het mij niet om de button beneden te krijgen. Eerst ha
 
 ![tech-wk7-3](https://github.com/user-attachments/assets/84ea5470-490c-4c35-8af0-7ee0a979285e)
 ![tech-wk7-4](https://github.com/user-attachments/assets/38e664ce-aa74-4933-ac16-51b5f90e62d5)
+
+Voor de laptopscherm heb ik een image geplaatst aan de linkerkant en de form aan de rechterkant. 
+
+![tech-wk7-6](https://github.com/user-attachments/assets/32dc5bf7-12af-4903-bbaa-e5ad6e642c09)
