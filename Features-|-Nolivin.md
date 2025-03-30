@@ -101,5 +101,39 @@ De machting concept heb ik een simpel lofi vormgeven op fimga en ik ga alleen de
 
 
 
+# week 7 
+
+## in code
+
+heb verder aan de quiz gewerkt ik heb daar in een terug knop in verwerkt en aan het einde van de quiz heb ik een overzicht knop gemaakt waar de alle vragen terug ziet zodat dubbel kan checken wat je heb beantwoord.
+
+
+
+verder heb eve een kleine basis voor de matching concept gemaakt maar ik loop daar vast om de betekent hoe ik het idee tot leven krijg.
+
+
+
+
+
+ik heb verder de details pagina reponsive gemaakt en de feedback van 3 erin gezet dat catrogies naast elkaar zijn in plaats van onder op de telefoon voormaat. 
+
+
+
+
+als laatst met de team hebben alle branches van ons bij elkaar gebracht.
+
+
+
+
+## do list deze week 
+
+- design rationaal maken 
+- me schermen af hebben
+- animaties toevoegen 
+- wiki fiksen 
+- de matching gedeelte fiksen 
+
+feedback vraag :
+
 
 
