@@ -107,15 +107,24 @@ De machting concept heb ik een simpel lofi vormgeven op fimga en ik ga alleen de
 
 heb verder aan de quiz gewerkt ik heb daar in een terug knop in verwerkt en aan het einde van de quiz heb ik een overzicht knop gemaakt waar de alle vragen terug ziet zodat dubbel kan checken wat je heb beantwoord.
 
+![image](https://github.com/user-attachments/assets/2723b827-f274-41ad-85aa-d6b27ffa7af7)
+
+![image](https://github.com/user-attachments/assets/8e8b580d-eb00-4303-b380-e9a59269cecb)
 
 
-verder heb eve een kleine basis voor de matching concept gemaakt maar ik loop daar vast om de betekent hoe ik het idee tot leven krijg.
+
+
+verder heb eve een kleine onderzpoek gedaan voor de matching concept gemaakt maar ik loop daar vast om de betekent hoe ik het idee tot leven krijg.
+![image](https://github.com/user-attachments/assets/e84d3796-a929-4f0a-bd24-6217e6168fd5)
 
 
 
 
 
 ik heb verder de details pagina reponsive gemaakt en de feedback van 3 erin gezet dat catrogies naast elkaar zijn in plaats van onder op de telefoon voormaat. 
+
+![image](https://github.com/user-attachments/assets/feeef36a-e505-4af8-abb9-5ce422866f97)
+
 
 
 
