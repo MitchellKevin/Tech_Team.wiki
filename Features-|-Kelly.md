@@ -37,7 +37,7 @@ Wij zijn nog bezig met het kiezen van de kleuren, maar ik wilde dat het thema bl
 wat is beter nav bar beneden of het boven houden maar dan een hamburgermenu?
 
 
-### Week 5
+## Week 5
 **Wireframes**
 
 Deze week heb ik de wireframes afgemaakt. We hebben uiteindelijk niet gekozen voor rode accenten, omdat we op dit moment besloten hebben om niet toe te voegen dat je op onze site ook tickets kan kopen. Om een meer consistente look te geven hebben we nu lichte en donkere kleuren blauw. 
@@ -61,7 +61,7 @@ Daarna ben ik deze week bezig geweest met de homepage van onze site en ik heb vo
 * webkit of overflow x voor de scrollbar
 * een witte img div achter de button en dan position bottom right
 
-### Week 6
+## Week 6
 
 **button van card**
 
@@ -98,7 +98,7 @@ Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het o
 * cursor bij hover veranderen
 * kleur van button aanpassen
 
-### week 7
+## week 7
 
 ![tech-wk7-1](https://github.com/user-attachments/assets/d8c81793-cae8-4390-ac71-cf0c35209578)
 
