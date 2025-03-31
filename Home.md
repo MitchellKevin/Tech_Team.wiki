@@ -90,4 +90,5 @@ Het platform moet visueel aantrekkelijk en motiverend zijn voor studenten(M)
 ### wireframes
 https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=BLNKrR1KTc5B25ri-1
 
-![stylesheet](https://github.com/user-attachments/assets/1485a9d9-cdc8-4e6f-b729-886c4823bb80)
+![stylesheet](https://github.com/user-attachments/assets/8d247d81-5452-4de1-8fa7-8523ba65bcf8)
+
