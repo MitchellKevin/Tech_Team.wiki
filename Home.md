@@ -21,7 +21,7 @@ Kelly
 
 Mitchell
 * Wanneer ik moeite heb met een reis zoeken, wil ik met de website een passende reis voor mij vinden, de uitkomst is dit zal gebeuren met de ingegeven data.
-*** Wanneer ik weinig tijd heb om een reis te zoeken die bij mij past, wil ik graag een website die dit snel voor mijn kan doen, de uitkomst zal zijn dat ik met een paar simpele vragen precies vind wat ik nodig heb**
+* **Wanneer ik weinig tijd heb om een reis te zoeken die bij mij past, wil ik graag een website die dit snel voor mijn kan doen, de uitkomst zal zijn dat ik met een paar simpele vragen precies vind wat ik nodig heb**
 * Wanneer ik geen zin heb om alle informatie te zoeken over die plek, wil ik graag dat alle belangrijke data overzichtelijk te vinden is op de website, de uitkomst is dat de belangrijke informatie gebaseerd op de input van de gebruiker staan bij de gekozen stad.
 
 Wesley
