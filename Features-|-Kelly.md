@@ -107,7 +107,7 @@ Ik heb de button verandert naar wit en de achtergrond wilden we ook eerst naar e
 **zoekpagina**
 
 ![tech-wk7-5](https://github.com/user-attachments/assets/e1549986-1dcf-461c-ba2c-6072d093639a)
-
+![tech-wk7-7](https://github.com/user-attachments/assets/4e9e5cf4-d96c-4d16-9736-58f05bff4bbd)
 
 
 **log in & sign in form**
@@ -121,8 +121,7 @@ Voor de laptopscherm heb ik een image geplaatst aan de linkerkant en de form aan
 
 ![tech-wk7-6](https://github.com/user-attachments/assets/32dc5bf7-12af-4903-bbaa-e5ad6e642c09)
 
-![tech-wk7-7](https://github.com/user-attachments/assets/4e9e5cf4-d96c-4d16-9736-58f05bff4bbd)
 
-Verder heb ik de zoekbalk kunnen verplaatsen in het midden en de account page gemaakt
+Verder heb ik de account page gemaakt
 
 ![tech-wk7-8](https://github.com/user-attachments/assets/644f0e9a-4976-4472-b5ed-7deabbb181c8)
