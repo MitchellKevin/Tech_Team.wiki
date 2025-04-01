@@ -170,6 +170,8 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 # UD added to account (CRUD)
 ![image](https://github.com/user-attachments/assets/247451d9-cf19-46f3-8a43-b90996a0446d)
 ![image](https://github.com/user-attachments/assets/d7d2030d-a7ba-4db4-8d2a-4c4d2d8bd3ff)
+![image](https://github.com/user-attachments/assets/3ad0e923-20d0-475a-96c9-4bc0faa7c314)
+![image](https://github.com/user-attachments/assets/4a353e47-fd4e-4682-b9ee-51df624f37cd)
 
 ## To-Do
 1. Like/save integration
