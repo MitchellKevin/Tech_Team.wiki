@@ -161,6 +161,15 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/7f4f1c0a-d5b2-46bc-b784-14b797e3f0e6)
 ![image](https://github.com/user-attachments/assets/505e89f7-b6db-4d6d-8c15-c42cc1120b77)
 
+## Week 8
+# shows img from db
+![image](https://github.com/user-attachments/assets/e032d4a6-2be2-427b-bb5b-e035245d4ca0)
+
+![image](https://github.com/user-attachments/assets/615d0886-f0b1-47ed-8929-50bbf3364039)
+
+# UD added to account (CRUD)
+![image](https://github.com/user-attachments/assets/247451d9-cf19-46f3-8a43-b90996a0446d)
+![image](https://github.com/user-attachments/assets/d7d2030d-a7ba-4db4-8d2a-4c4d2d8bd3ff)
 
 ## To-Do
 1. Like/save integration
