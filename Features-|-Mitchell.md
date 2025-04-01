@@ -173,6 +173,13 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/3ad0e923-20d0-475a-96c9-4bc0faa7c314)
 ![image](https://github.com/user-attachments/assets/4a353e47-fd4e-4682-b9ee-51df624f37cd)
 
+# Search Bar Regex
+![image](https://github.com/user-attachments/assets/3d6f8e30-4806-410d-a237-6fd8d70a2d7c)
+![image](https://github.com/user-attachments/assets/c3826bc1-265c-4460-bf14-0f3977814539)
+![image](https://github.com/user-attachments/assets/4d8ca9ec-2f03-4fc9-bdb8-2fe8b58e2b32)
+![image](https://github.com/user-attachments/assets/6b137e17-9a42-4a49-a239-cf4b8d4ff9f2)
+
+
 ## To-Do
 1. Like/save integration
 2. Account CRUD
