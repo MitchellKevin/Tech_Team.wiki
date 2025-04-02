@@ -183,6 +183,7 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/34496115-6a59-4352-b84b-1f6194990a6a)
 
 Gebruik gemaakt van een foreach om door alle plekken heen te gaan
+![image](https://github.com/user-attachments/assets/faeb41e9-e9b6-492c-bc63-7565eebcec9c)
 
 ## To-Do
 1. Like/save integration
