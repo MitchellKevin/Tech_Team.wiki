@@ -179,6 +179,10 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/4d8ca9ec-2f03-4fc9-bdb8-2fe8b58e2b32)
 ![image](https://github.com/user-attachments/assets/6b137e17-9a42-4a49-a239-cf4b8d4ff9f2)
 
+# Destination Tiles(citycards)
+![image](https://github.com/user-attachments/assets/34496115-6a59-4352-b84b-1f6194990a6a)
+
+Gebruik gemaakt van een foreach om door alle plekken heen te gaan
 
 ## To-Do
 1. Like/save integration
