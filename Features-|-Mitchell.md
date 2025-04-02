@@ -91,6 +91,8 @@ Het volgende punt op de agenda was om in te loggen en te checken of het wachtwoo
 ![image](https://github.com/user-attachments/assets/d1168f14-8871-47e1-9abf-87a269eb8cfa)
 
 ## Multer
+Multer wilde we toepassen voor de pfp van de gebruiker
+
 ![image](https://github.com/user-attachments/assets/90bda85f-5d61-44e7-830d-b42cceb560ac)
 ![image](https://github.com/user-attachments/assets/90890dca-6a6b-4bff-9c1b-3d9e2578f107)
 ![image](https://github.com/user-attachments/assets/b2f760a4-0d22-4e03-9b8f-d9dd73b567da)
