@@ -70,3 +70,16 @@ maar om dit te doen heb ik gezocht naar manieren om via een tool de api data te 
 daarom heb ik uiteindelijk de data dat ik ophaal van de api overgezet in een json bestand helaas werd de data niet volledig in json vertoond dus moest ik handmatig de json bestand veranderen naar correct json.
 ![image](https://github.com/user-attachments/assets/586aaf08-d790-4cda-9007-616895ff1a3e)
 
+## Week 7
+In week 7 zijn we bezig geweest met alle merch conflicts die we hadden we hadden allemaal in onze eigen branch gewerkt dus er moest heel veel gemerged worden in git daar zijn we voor een tijd mee bezig geweest
+
+![image](https://github.com/user-attachments/assets/6699a7db-e3db-4094-bed6-e169dbb46dc6)
+Voorbeeld van merge conflict(had helaas niet veel screenshots van merge conflicts)
+
+daarnaast ben ik die week bezig geweest met een technische tekening van het algoritme die we willen bouwen dit proberen we volledig in kaart te brengen zodat het makkelijk voor mij is met hoe de structuur is waardoor ik makkelijker het structuur kan coderen.
+
+![image](https://github.com/user-attachments/assets/77e91a1e-332d-45bc-b8c6-6c6c3461cc8c)
+
+
+
+
