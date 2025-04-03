@@ -125,3 +125,14 @@ Voor de laptopscherm heb ik een image geplaatst aan de linkerkant en de form aan
 Verder heb ik de account page gemaakt
 
 ![tech-wk7-8](https://github.com/user-attachments/assets/644f0e9a-4976-4472-b5ed-7deabbb181c8)
+
+## Week 8
+Deze week heb ik de account page responsive gemaakt. Het idee was eerst om bij de favorieten te laten zien welke steden je laatst hebt bezocht en dat je kan sorteren op basis van stad of attractie. Deze heb ik hiervoor gekozen om weg te halen, omdat we niet kunnen tracken welke gebruikers laatst hebben bekeken en ook de api voor de attracties werkt niet helemaal als gepland. Dus heb ik hiervoor gekozen om de favorieten hier te plaatsen, hierdoor is het ook makkelijker te bereiken voor gebruikers. 
+
+![tech-wk8-1](https://github.com/user-attachments/assets/483dabdf-d5fb-40ea-8aa2-9f45056db977)
+
+en heb ik de settings gemaakt van het account
+
+![tech-wk8-2](https://github.com/user-attachments/assets/27b348c1-1bed-4042-b4e4-83af3a4fc196)
+
+
