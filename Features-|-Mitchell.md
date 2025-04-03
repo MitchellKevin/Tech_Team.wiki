@@ -199,6 +199,7 @@ Gebruik gemaakt van een foreach om door alle plekken heen te gaan
 ![image](https://github.com/user-attachments/assets/f3187c5e-544c-4467-b57e-e70040fb8928)
 ![image](https://github.com/user-attachments/assets/eabe56f3-0d1b-4f09-a405-40189c338c45)
 ![image](https://github.com/user-attachments/assets/798f0175-c8cd-4716-bb43-5bf58a0cb312)
+![image](https://github.com/user-attachments/assets/46838c4a-c780-4581-98fc-12300d07ebae)
 
 
 ## To-Do
