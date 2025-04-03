@@ -7,7 +7,7 @@ Tijdens het maken van de oefenopdracht lukte het mij niet om de database te verb
 
 
 ### Moodboard
-Deze week heb ik voor het conceptualiseren een moodboard gemaakt. Voor dit moodboard heb ik gekozen voor designs die een clean en betrouwbaar gevoel uitstralen. 
+Deze week heb ik voor het conceptualiseren een moodboard gemaakt. Voor dit moodboard heb ik gekozen voor designs die een clean en betrouwbaar gevoel uitstralen.
 
 ![moodboard](https://github.com/user-attachments/assets/8076d3f1-2042-49cf-9f8c-19bf9edb4d6c)
 
@@ -40,9 +40,9 @@ wat is beter nav bar beneden of het boven houden maar dan een hamburgermenu?
 ## Week 5
 **Wireframes**
 
-Deze week heb ik de wireframes afgemaakt. We hebben uiteindelijk niet gekozen voor rode accenten, omdat we op dit moment besloten hebben om niet toe te voegen dat je op onze site ook tickets kan kopen. Om een meer consistente look te geven hebben we nu lichte en donkere kleuren blauw. 
+Deze week heb ik de wireframes afgemaakt. We hebben uiteindelijk niet gekozen voor rode accenten, omdat we op dit moment besloten hebben om niet toe te voegen dat je op onze site ook tickets kan kopen. Ook heb ik gekozen om rode accenten toch niet te doen, omdat dat te veel clasht met blauw en als accent straalt het niet goedkoop uit, maar als een noodgeval/belangrijk ding. Om een meer consistente look te geven hebben we nu lichte en donkere kleuren blauw. 
 
-Ik zat heel erg met het idee dat we een unieke site moesten hebben, maar na het overleggen met het groepje hebben we toch een meer basic design gekozen. Want dat oogt ook fijn en is makkelijker te navigeren voor gebruikers. 
+Ik zat heel erg met het idee dat we een unieke site moesten hebben, maar na het overleggen met het groepje hebben we toch een meer basic design gekozen. Want dat oogt ook fijn en is makkelijker te navigeren voor gebruikers.
 ![tech-w5-5](https://github.com/user-attachments/assets/7ec9861f-36a0-4563-957b-916ab1e4ac11)
 
 
@@ -127,6 +127,9 @@ Verder heb ik de account page gemaakt
 ![tech-wk7-8](https://github.com/user-attachments/assets/644f0e9a-4976-4472-b5ed-7deabbb181c8)
 
 ## Week 8
+
+**Account**
+
 Deze week heb ik de account page responsive gemaakt. Het idee was eerst om bij de favorieten te laten zien welke steden je laatst hebt bezocht en dat je kan sorteren op basis van stad of attractie. Deze heb ik hiervoor gekozen om weg te halen, omdat we niet kunnen tracken welke gebruikers laatst hebben bekeken en ook de api voor de attracties werkt niet helemaal als gepland. Dus heb ik hiervoor gekozen om de favorieten hier te plaatsen, hierdoor is het ook makkelijker te bereiken voor gebruikers. 
 
 ![tech-wk8-1](https://github.com/user-attachments/assets/483dabdf-d5fb-40ea-8aa2-9f45056db977)
@@ -134,5 +137,23 @@ Deze week heb ik de account page responsive gemaakt. Het idee was eerst om bij d
 en heb ik de settings gemaakt van het account
 
 ![tech-wk8-2](https://github.com/user-attachments/assets/27b348c1-1bed-4042-b4e4-83af3a4fc196)
+
+**Zoekresultaten**
+
+Bij het opmaken van de kaarten van de zoekresultaten kwam ik erachter dat als er maar 1 resultaat was dat de kaart vreemd ging gedragen en dit heb ik uiteindelijk kunnen fixen door een max-width te geven.
+
+![tech-wk8-7](https://github.com/user-attachments/assets/81959ae6-3d84-4eef-9535-63e4bba321e9)
+ 
+**Vriendenlijst**
+
+We misten ook nog een pagina voor de vriendenlijst, dus die heb ik ook nog gemaakt. Je kan hier alleen je vrienden zien, omdat het niet een mogelijkheid is om hier nog iets mee te doen zoals verwijderen. Je kan wel hun naam en nummer zien. Daarom is deze pagina vrij simpel. 
+
+![tech-wk8-3](https://github.com/user-attachments/assets/4a5edff4-9ae4-4e71-b7ea-0f509f1f715f)
+
+**Sorteren**
+
+Bij de zoekresultaten heb ik een knop toegevoegd zodat het ook sorteerbaar is van a tot z en andersom. Dit heb ik met behulp van de codepen kunnen doen. Ook ben ik begonnen met een filterfunctie voor de types: food, cultural and historical. Deze heb ik nu weggehaald, omdat we alleen de api gaan oproepen in de detailpagina. 
+
+![image](https://github.com/user-attachments/assets/04e4ebb3-4b73-46a5-8d24-6db266e87bb3)
 
 
