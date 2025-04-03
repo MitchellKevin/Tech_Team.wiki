@@ -135,5 +135,14 @@ voor de quizresult page heb ik ook nog alle destination data op moeten halen dit
 
 ![image](https://github.com/user-attachments/assets/268c327c-4a6e-40f4-97c7-0d9f8bbf4316)
 
+![image](https://github.com/user-attachments/assets/c327081b-316a-43d5-8949-fbb2ecd06562)
+
+Daarnaast heb ik ook de verwijzing van de quiz naar quizresultaat gedaan dat kon je doen door in de form action te veranderen naar .quizzResultaat maar dan zou hij het niet gelijk doen want je moet de pagina nog de method GET geven want voor deze pagina gebruiken we app.get inplaats van post.
+
+![image](https://github.com/user-attachments/assets/d475cedf-d61b-4eea-956c-ac6300133f4c)
+
+
+
+
 
 
