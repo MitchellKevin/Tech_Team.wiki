@@ -68,13 +68,16 @@ https://www.youtube.com/watch?v=PBcqGxrr9g8
 
 ## week 6
 
-### in code 
+### in code
 
 ik heb de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons. 
 
 ### code oplossing voor quiz
 
 Ik bedacht deze form-structuur voor de quiz en zette een eerste conceptcode op met basisstukken van Berry in de chat. Dit deed ik om het verder te laten verbinden met Java, aangezien ik nog nooit zo'n functie in code had gemaakt.
+
+![Screenshot 2025-04-03 183342](https://github.com/user-attachments/assets/9942cb9e-f2b4-428d-87bc-0bed5d844e34)
+
 
 ### feedback
 Na de feedback over mijn buttons kwam ik erachter dat radiobuttons erg toegankelijk zijn en goed werken voor websites. Daarom heb ik ervoor gekozen om ze te houden, aangezien ons doel is om de site zo toegankelijk mogelijk te maken voor onze gebruikers. 
