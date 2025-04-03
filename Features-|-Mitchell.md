@@ -192,6 +192,7 @@ Gebruik gemaakt van een foreach om door alle plekken heen te gaan
 
 #API
 ![image](https://github.com/user-attachments/assets/41975f5c-0e85-476a-a2f1-42fbd6d04341)
+![image](https://github.com/user-attachments/assets/0b0deeb3-baad-4fae-a601-1baa13349c66)
 
 ## To-Do
 1. Like/save integration
