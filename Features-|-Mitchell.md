@@ -202,6 +202,9 @@ Gebruik gemaakt van een foreach om door alle plekken heen te gaan
 ![image](https://github.com/user-attachments/assets/46838c4a-c780-4581-98fc-12300d07ebae)
 
 
+![image](https://github.com/user-attachments/assets/de921557-ba0a-4411-bd14-9651b5930b40)
+
+
 ## To-Do
 1. Like/save integration
 2. Account CRUD
