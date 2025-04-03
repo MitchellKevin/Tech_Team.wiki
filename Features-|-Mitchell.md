@@ -108,6 +108,7 @@ Danny had gezegd tijdens zijn presentatie dat security de verantwoording is van 
 
 https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-F8G0OCWETW.pdf
 
+
 Array van database gegevens:
 Ik wilde een array maken van gebruikers, zodat ik de _id kon gebruiken voor een dynamische url. 
 
