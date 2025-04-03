@@ -61,13 +61,19 @@ Dit is de video die ik heb gekeken om de vragenlijst te fixen, maar uiteindelijk
 
 https://www.youtube.com/watch?v=PBcqGxrr9g8
 
+### de notitie dat ik heb gemaakt met berry zijn advies voor de quiz
+![image](https://github.com/user-attachments/assets/fd4e75d2-dcbe-476d-b07b-35f3bb92ba1f)
+
 
 ## week 6
 
 ### in code 
 deze heb ik gezetten om mijn database te verbinden met met visual code.
 
-de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons.
+de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons. 
+
+### feedback
+Na de feedback over mijn buttons kwam ik erachter dat radiobuttons erg toegankelijk zijn en goed werken voor websites. Daarom heb ik ervoor gekozen om ze te houden, aangezien ons doel is om de site zo toegankelijk mogelijk te maken voor onze gebruikers. 
 
 ![image](https://github.com/user-attachments/assets/db0452e4-9763-445b-8992-2cb088a1c57b)
 
