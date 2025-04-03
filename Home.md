@@ -1,4 +1,22 @@
 # Project Tech
+## about
+Onze website helpt studenten die willen reizen in Europa door hen te matchen met steden die passen bij hun voorkeuren en interesses. Op basis van de ingevoerde voorkeuren krijgen ze een stad toegewezen, samen met alle relevante informatie zoals bezienswaardigheden, lokale activiteiten en nuttige tips, zodat ze hun reis optimaal kunnen plannen.
+
+## How to Build
+1. Open de terminal
+2. Download 
+* Git
+* Express
+* Express-session
+* Cookie-parser
+* Bcrypt
+* Multer
+* MongoDB
+* Dotenv
+
+3. git clone https://github.com/MitchellKevin/Tech_Team.git
+ 
+
 ## Week 3
 ### Brainstormen
 * Recepten website, zodat je met de ingredienten in huis hebt recepten kan vinden.
@@ -91,3 +109,4 @@ Het platform moet visueel aantrekkelijk en motiverend zijn voor studenten(M)
 https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=BLNKrR1KTc5B25ri-1
 
 ![stylesheet](https://github.com/user-attachments/assets/e13df254-b70c-465f-9713-fd65b14f762e)
+
