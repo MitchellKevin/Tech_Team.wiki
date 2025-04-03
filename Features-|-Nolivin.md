@@ -142,7 +142,53 @@ als laatst met de team hebben alle branches van ons bij elkaar gebracht.
 - wiki fiksen 
 - de matching gedeelte fiksen 
 
-feedback vraag :
+# Week 8
+Deze week was het tijd om de laatste dingen af te ronden voordat we alles gingen inleveren. Ik heb ervoor gezorgd dat alles goed werkte en dat het design en de code klopten.
+
+## Wireframes
+Voor de schermen heb ik duidelijke wireframes gemaakt, zodat ik wist hoe alles eruit moest zien en hoe het zou werken in de uiteindelijke versie. Dit hielp me om overzicht te houden bij het bouwen van de prototypes.
+
+## Quizscherm
+Ik heb gekozen voor een compacte en overzichtelijke stijl, zodat gebruikers makkelijk door de quiz kunnen gaan zonder afleiding. Het moest intuïtief en snel werken, zodat de gebruiker zonder gedoe door de vragen heen klikt.
+
+## Detailpagina
+Voor de categorieën op de detailpagina heb ik een stijl ontworpen waarin alle API-data duidelijk wordt weergegeven. Hierdoor kunnen gebruikers snel zien welke activiteiten er te doen zijn in een bepaalde stad. Ik heb gekozen voor een compacte opzet, zodat alle info direct zichtbaar is zonder dat je eindeloos hoeft te scrollen. Daarnaast heb ik voor de andere steden een vaste stijl aangehouden, zodat alles er consistent uitziet.
+
+## Matching vrienden
+Het matchingscherm heb ik vormgegeven op basis van het concept dat ik had bedacht. Omdat ik vanaf het begin verantwoordelijk was voor dit onderdeel, heb ik ook de front-end en de styling op me genomen. Ik heb de stijl zoveel mogelijk laten aansluiten op de quizpagina, zodat alles er als één geheel uitziet.
+
+## Code & Ontwikkeling
+Ik heb de front-end van alle schermen gemaakt en verbeterd, zodat alles goed werkte en er strak uitzag.
+
+## Quizpagina
+Het aantal vragen is verminderd van 10 naar 6 om de quiz korter en fijner te maken.
+
+De slider bij vraag 4 heb ik vervangen door normale knoppen, zodat de back-end makkelijker de antwoorden kon verwerken.
+
+Ik heb een vraag-teller toegevoegd, zodat de gebruiker weet hoe ver hij is.
+
+De vragen heb ik aangepast zodat de back-enders makkelijker met de data kunnen werken. Bij de slider was dat namelijk lastig.
+
+Er zit nu een fade-in en fade-out animatie tussen de vragen, waardoor de overgang veel soepeler en visueel leuker is.
+
+Ik heb een progress bar toegevoegd, zodat gebruikers kunnen zien hoe ver ze zijn in de quiz.
+
+## Detailpagina
+Ik heb de API-data goed gestyled en verwerkt in de detailpagina, zodat de informatie netjes en overzichtelijk wordt weergegeven.
+
+Alles is zo gebouwd dat het goed werkt op verschillende pagina’s en dat de layout netjes blijft, ongeacht hoeveel data er wordt geladen.
+
+## Matchingpagina
+Ik heb de code van de back-enders aangepast en gestyled zodat het beter werkte binnen de front-end.
+
+De pagina is volledig responsive gemaakt, zodat het goed werkt op verschillende apparaten en voor alle steden binnen de app.
+
+Verder heb ik alle stijlen en aanpassingen toegevoegd in de stagingomgeving, omdat ik werkte in een aparte branch. Dit zorgde ervoor dat alles goed getest kon worden voordat het werd samengevoegd met de hoofdversie van de app.
+
+
+
+
+
 
 
 
