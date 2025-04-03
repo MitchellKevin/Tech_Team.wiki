@@ -1,50 +1,32 @@
-# conceptualiseren
+
 ## week 3
-op het idee gekomen om een reis matching site maken voor studenten. 
+### conceptualiseren
+op het idee gekomen om een reis matching site maken voor studenten.na het brainstrom sessie en en soort van gebruik maken van de methode "Gek, gekker, goed". Hierbij hebben we onze ideeën opgedeeld in drie categorieën: makkelijk, algemeen en iets geks. een beetje de crazy 8 want we hebben een documtentatie van gezet in de google docs
 
-## week 5
-maken van de les opdracht de loader 
-![image](https://github.com/user-attachments/assets/0b90ab8c-bd39-435e-997c-656d34847998)
+![image](https://github.com/user-attachments/assets/3abebbae-2a85-47b4-bc48-c3243dcd65c4)
 
-eerst hebben we een color style gekozen maar we zitten nog te exprimenteren maar we weten dat we vertrouwen willen uiten aan de doelgroep zo ikhad gebruik gemaakt van de kleur blauw.
-![image](https://github.com/user-attachments/assets/1a924ae1-7946-4d0b-8b80-d3b051e2843a)
+ 
 
 
-lo fi schermen gemaakt voor de mobiel app
+#  week 4
 
-![image](https://github.com/user-attachments/assets/6f4831d6-dd8b-4f26-ab7e-49b723897791)
+- maken van de les opdracht de loader 
+![Screenshot 2025-03-07 103256](https://github.com/user-attachments/assets/b628b659-c7fe-49cd-9e84-12a34a7bc8f8)
 
-
-me fi schermen gemaakt voor de desktop
-
-![image](https://github.com/user-attachments/assets/4223f93d-1a17-4113-98c8-556b90c863f1)
-
+- eerst hebben we een color style gekozen maar we zitten nog te experimenteren maar we weten dat we vertrouwen willen uiten aan de doelgroep zo ik had gebruik gemaakt van de kleur blauw.
+![Screenshot 2025-03-07 105518](https://github.com/user-attachments/assets/fa62baef-fe51-44c5-b3c8-efa9b0edba18)
 
 
-
-Competentie A. Oriënteren en begrijpen
-
-De product eisen dat ik heb onderzocht deze week is load bar en de vormgeving voor de gebruiker. 
-
-De techniek waar ik aan zat was het maken van een load bar van les opdrachten. Visual zat ik te schermen te vormgeven en daar onderling sparren met me team genoten welke goed waren. 
-
-Er is niet perse een oplossing uitgekomen meer een conclusie van opties dat gebruikt kan worden. 
+##  lo fi schermen gemaakt voor de mobiel app
+![Screenshot 2025-03-07 103024](https://github.com/user-attachments/assets/f5540059-90fb-4de7-9a03-2ddb7e8df05b)
 
 
-Competentie B. Verbeelden en conceptualiseren
+## me fi schermen gemaakt voor de desktop
 
-De belang dat ik heb verwerkt van eindgebruiker was in de vormgeving de benodigde onderdelen te verwerkt te hebben in vormgeving zoals profiel , Matching scherm en de view scherm 
-
-Competentie C. Prototypen en uitwerken
-
-Gekozen oplossing hebben we gewoon verwerkt op onze figma om met de eisen van onze gebruiker te hebben vormgegeven. 
-
-Onze team afspraken dat we gebruiken van een specifieke kleur,
-
-Kwa functionaliteit heb nog niks gedaan vanwege dat we het nog niet hebben gecodeerd. 
+![Screenshot 2025-03-07 103129](https://github.com/user-attachments/assets/f915fe4d-c963-4e06-bba1-9c971512d223)
 
 
-week 5
+# week 5
 
 concept gemaakt
 
