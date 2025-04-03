@@ -47,6 +47,17 @@ Wesley
 * Wanneer ik toch iets anders daar wil doen dan ik had ingeplanned, wil ik graag snel zien wat er in daar te doen is, de uitkomst is met behulp van de data meerdere plekken in de stad laten zien.
 * wanneer ik geen idee heb waar ik naartoe wil gaan, wil ik graag locaties voor me krijgen, de uitkomst is dat met behulp van de algoritme een leuke locatie vinden om naartoe te gaan.
 
+Nolivin 
+
+- Wanneer ik een roadtrip door Europa wil maken
+Als ik een roadtrip door Europa plan, wil ik een route kunnen uitstippelen met interessante tussenstops en handige tips over tolwegen en tankstations, zodat ik zonder stress kan reizen.
+
+- Wanneer ik met de trein door Europa wil reizen
+Als ik Europa per trein wil verkennen, wil ik eenvoudig een overzicht van treinroutes, prijzen en treinkaarten kunnen vinden, zodat ik mijn reis efficiënt kan plannen.
+
+- Wanneer ik een goedkope stedentrip wil maken
+Als ik een stedentrip in Europa wil maken, wil ik een lijst met betaalbare maar leuke steden en budgetvriendelijke tips, zodat ik een toffe reis kan maken zonder te veel uit te geven.
+
 ### Functies
 
 ### Requirement list
