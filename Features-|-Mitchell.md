@@ -249,6 +249,8 @@ Volgende punt op de agenda was de zoekbalk. Die werkt op de manier dat hij de zo
 ![image](https://github.com/user-attachments/assets/615d0886-f0b1-47ed-8929-50bbf3364039)
 
 # Destination Tiles(citycards)
+Een belangrijk onderdeel voor de website was dat de steden geliked kunnen worden, omdat dit de basis is voor de matching feature. Dit was nog best een uitdaging, want de cityCards waren eerst partials die elke keer gedulicated waren. Ik kon geen value mee sturen aan zo gezegd luch. Dus ik moest de cityCards eerst dynamic maken met een foreach loopt hij door alle bestemmingen in de database en vult de informatie in de cityCards, doordat elke cityCard nu allemaal uniek zijn kon ik mijn like-ing van eerder proberen te intergeren met de front-end. Dit werkte, maar de gebruiker krijgt alleen nog geen feedback, maar hier had ik helaas geen tijd meer voor.
+
 ![image](https://github.com/user-attachments/assets/34496115-6a59-4352-b84b-1f6194990a6a)
 
 Gebruik gemaakt van een foreach om door alle plekken heen te gaan
@@ -268,8 +270,8 @@ De Api was eigenlijk niet mijn taak, maar die van Wesley. Het probleem was dat W
 ![image](https://github.com/user-attachments/assets/f3187c5e-544c-4467-b57e-e70040fb8928)
 ![image](https://github.com/user-attachments/assets/eabe56f3-0d1b-4f09-a405-40189c338c45)
 ![image](https://github.com/user-attachments/assets/798f0175-c8cd-4716-bb43-5bf58a0cb312)
-![image](https://github.com/user-attachments/assets/46838c4a-c780-4581-98fc-12300d07ebae)
 
 De volgende stap was filteren van deze data op basis van history, food en cultural.
+![image](https://github.com/user-attachments/assets/46838c4a-c780-4581-98fc-12300d07ebae)
 
 ![image](https://github.com/user-attachments/assets/de921557-ba0a-4411-bd14-9651b5930b40)
