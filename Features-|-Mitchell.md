@@ -204,7 +204,7 @@ Dit zijn de mogelijke matches kijkend naar gezamenlijke opgeslagen steden
 ![image](https://github.com/user-attachments/assets/7f4f1c0a-d5b2-46bc-b784-14b797e3f0e6)
 ![image](https://github.com/user-attachments/assets/505e89f7-b6db-4d6d-8c15-c42cc1120b77)
 
-## Week 8
+# Week 8
 # shows img from db
 Volgende punten waren:
 Dynamic Paging
