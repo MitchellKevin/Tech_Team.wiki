@@ -30,9 +30,9 @@ op het idee gekomen om een reis matching site maken voor studenten.na het brains
 
 # week 5
 
-concept gemaakt
+## matching concept bedacht
 
-na onze feedback sessie in de merkt we dat we op onze idee nog niet helemaal iets hadden wat met matching te maken heeft na eve watdenken kwam ik op het idee voor oplossing. en ik maakt een shets ervoor zodat ik een conpect had dat ik aan me team leaden kon laten zien  
+Na onze feedbacksessie merkten we dat ons idee nog niet echt iets met matching te maken had. Na even nadenken kwam ik op een mogelijke oplossing. Ik maakte een schets zodat ik een concreet concept had om aan mijn teamleiders te laten zien.
 
 ![WhatsApp Image 2025-03-17 at 12 12 58](https://github.com/user-attachments/assets/194deb62-cf69-4f3b-85d6-e6ae0f0d1e58)
 
