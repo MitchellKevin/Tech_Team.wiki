@@ -69,9 +69,12 @@ https://www.youtube.com/watch?v=PBcqGxrr9g8
 ## week 6
 
 ### in code 
-deze heb ik gezetten om mijn database te verbinden met met visual code.
 
-de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons. 
+ik heb de quiz/vragenlijst laten werken dingen gingen mis met me java code zo behulp met chat gpt kon ik zien waar ik fout mee ging. zit nog alleen uitvolgen hoe ik de radio button ga laten vormgeven dat lijkt op normaal grote vierkant buttons. 
+
+### code oplossing voor quiz
+
+Ik bedacht deze form-structuur voor de quiz en zette een eerste conceptcode op met basisstukken van Berry in de chat. Dit deed ik om het verder te laten verbinden met Java, aangezien ik nog nooit zo'n functie in code had gemaakt.
 
 ### feedback
 Na de feedback over mijn buttons kwam ik erachter dat radiobuttons erg toegankelijk zijn en goed werken voor websites. Daarom heb ik ervoor gekozen om ze te houden, aangezien ons doel is om de site zo toegankelijk mogelijk te maken voor onze gebruikers. 
