@@ -200,6 +200,8 @@ De pagina is volledig responsive gemaakt, zodat het goed werkt op verschillende 
 
 Verder heb ik alle stijlen en aanpassingen toegevoegd in de stagingomgeving, omdat ik werkte in een aparte branch. Dit zorgde ervoor dat alles goed getest kon worden voordat het werd samengevoegd met de hoofdversie van de app.
 
+![image](https://github.com/user-attachments/assets/499a7aa9-d641-4753-8693-b702d0c5b1a4)
+
 
 
 
