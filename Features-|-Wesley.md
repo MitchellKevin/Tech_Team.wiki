@@ -15,14 +15,16 @@ for de api hebben we gekozen voor de Travel Guide API
 
 ### concept
 
-we zijn bexzig geweest met een color pallet voor de website hier zijn we nog mee aan het experimenteren wat er idiaal is voor onze doelgroep en stijl.
+we zijn bezig geweest met een color pallet voor de website hier zijn we nog mee aan het experimenteren wat er idiaal is voor onze doelgroep en stijl.
 
-![image](https://github.com/user-attachments/assets/e03a254f-b285-45d5-bfae-3479ea1e7c31)
+![image](https://github.com/user-attachments/assets/9bfd4d3c-0241-400e-a307-c06fc731ae5b)
+
 
 
 me fi scherm
 
-![image](https://github.com/user-attachments/assets/07533314-3e00-4d6b-a6e5-0ee9d3ce589d)
+![image](https://github.com/user-attachments/assets/1eef22cf-9566-43e3-9e80-86a997bfb844)
+
 
 ## Week 5
 
