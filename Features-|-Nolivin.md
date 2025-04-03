@@ -30,25 +30,34 @@ op het idee gekomen om een reis matching site maken voor studenten.na het brains
 
 concept gemaakt
 
-na onze feedback sessie in de merkt we dat we op onze idee nog niet helemaal iets hadden wat met matching te maken heeft na eve na denken kwam ik op het idee voor oplossing.
+na onze feedback sessie in de merkt we dat we op onze idee nog niet helemaal iets hadden wat met matching te maken heeft na eve watdenken kwam ik op het idee voor oplossing. en ik maakt een shets ervoor zodat ik een conpect had dat ik aan me team leaden kon laten zien  
 
 ![WhatsApp Image 2025-03-17 at 12 12 58](https://github.com/user-attachments/assets/194deb62-cf69-4f3b-85d6-e6ae0f0d1e58)
 
 na feedback van danny heb ik een duidelijke oplossing wat ik nog verder moet uitwerken.
 
+danny zijn feedback : 
+het is zeker matching maar ik zou de chat gedeelte laten en alleen laten zien hoe het matching werkte.
+
+
 daarnaast was ook bezig met het maken van de prototype van deze twee schermen : 
 
-![image](https://github.com/user-attachments/assets/26767950-4073-467d-ba75-807593a6c75d)
+![Screenshot 2025-03-17 122029](https://github.com/user-attachments/assets/829532c2-8ae7-4e0a-aea8-cd55847f0a1c)
 
-de detail scherm ging best volt maar de quiz/vragen lijst had ik best wat struggles ermee 
+## Code & Ontwikkeling
 
-
-dit is de pagina 
-
-![image](https://github.com/user-attachments/assets/22856a76-f1c0-4307-8b08-fe0af9b76393)
+Het detailscherm ging eigenlijk best vlot, maar bij de quiz- of vragenlijst had ik wel wat struggles. Om dit op te lossen, ben ik zelf verder op onderzoek uitgegaan. Ik heb YouTube-video’s bekeken om te kijken wat de beste aanpak zou zijn. Uiteindelijk ben ik naar Berry (onze docent) gegaan, die me hielp om een betere structuur in mijn code aan te brengen. Hij gaf aan dat het een formulier moest worden met labels en radiobuttons, zodat ik eerst de basis goed neerzette voordat ik me bezig ging houden met de styling. Dit hielp enorm, want zo kon ik me focussen op de functionaliteit en zorgen dat alles goed werkte voordat ik verder ging met de opmaak.
 
 
-dit is de video wat ik nu kijk om het te fiksen voor de vragen lijst : 
+- dit is de detail pagina 
+
+![Screenshot 2025-03-17 122855](https://github.com/user-attachments/assets/e0e436e4-8990-4c66-863c-3c9cb2a66f48)
+
+
+- voor de quiz scherm had niks vanwege dat het niet goed ging
+
+
+Dit is de video die ik heb gekeken om de vragenlijst te fixen, maar uiteindelijk heb ik die laten liggen en het advies van Berry opgevolgd.
 
 https://www.youtube.com/watch?v=PBcqGxrr9g8
 
