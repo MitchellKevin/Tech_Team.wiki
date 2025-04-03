@@ -194,9 +194,9 @@ Het aantal vragen is verminderd van 10 naar 6 om de quiz korter en fijner te mak
 
 
 ## Matchingpagina
-Ik heb de code van de back-enders aangepast en gestyled zodat het beter werkte binnen de front-end.
+- Ik heb de code van de back-enders aangepast en gestyled zodat het beter werkte binnen de front-end.
 
-De pagina is volledig responsive gemaakt, zodat het goed werkt op verschillende apparaten en voor alle steden binnen de app.
+- De pagina is volledig responsive gemaakt, zodat het goed werkt op verschillende apparaten en voor alle steden binnen de app.
 
 Verder heb ik alle stijlen en aanpassingen toegevoegd in de stagingomgeving, omdat ik werkte in een aparte branch. Dit zorgde ervoor dat alles goed getest kon worden voordat het werd samengevoegd met de hoofdversie van de app.
 
