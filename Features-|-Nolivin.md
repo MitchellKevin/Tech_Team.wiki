@@ -14,6 +14,8 @@ op het idee gekomen om een reis matching site maken voor studenten.na het brains
 ![Screenshot 2025-03-07 103256](https://github.com/user-attachments/assets/b628b659-c7fe-49cd-9e84-12a34a7bc8f8)
 
 - eerst hebben we een color style gekozen maar we zitten nog te experimenteren maar we weten dat we vertrouwen willen uiten aan de doelgroep zo ik had gebruik gemaakt van de kleur blauw.
+
+
 ![Screenshot 2025-03-07 105518](https://github.com/user-attachments/assets/fa62baef-fe51-44c5-b3c8-efa9b0edba18)
 
 
