@@ -86,7 +86,46 @@ daarnaast ben ik die week bezig geweest met een technische tekening van het algo
 ## week 8
 
 ### api data naar dynamic page via database (en ophalen via city)
+voor de dynamic pages wilde ik eerst de stad's naam uit de database halen om die aan te roepen samen met de api zodat het niet 1 stad is de hele tijd.
+Dat heb ik gedaan met een nieuwe functie genaamd fetchdbdata() deze functie zorgt ervoor dat de destinations collections wordt aangeroepen (collection waar de stad data in zit) waar ik vervolgens specifieker de city uit wil halen dat deed ik met .findOne en dan (city: cityname) waarna ik die return door de const aan te roepen van de .findOne.
 
-### 
+![image](https://github.com/user-attachments/assets/a1db57a3-cd9a-42c8-a278-6d03e56caaf6)
+
+Daarnaast zet ik in de app.get waar ik de api en location in wil aanroepen dezelfde constant als de return en wat ik daarbij doe is ik roep de functie fetchdbdata aan en ik verander de variable naar wat ik wil veranderen zoals fetchdbdata("amsterdam")deze zou ik later ook nog kunnen veranderen naar de correcte destination page en dan roep ik hem aan via de travelguideapi(cityData) dat ik uiteindelijk dataString hebt genoemd.
+
+![image](https://github.com/user-attachments/assets/4cf656fc-2edc-4302-ac97-831054ede4e3)
+
+maar ik moet deze cityData ook nog oproepen via de api zelf daarbij heb ik de travelguideapi van eerder verkleined en compacter gemaakt waardoor ik ook makkelijker in de code kan zeggen dat ik de region van de api wil ophalen met de data van cityData daarbij moet er ook nog specifiek aangegeven worden dat je zoekt voor de city naam van de database dat doe je door cityData.city want cityData zelf haalt de volledige lijst van destinations op.
+
+![image](https://github.com/user-attachments/assets/ba20cfbc-9941-4bb0-af51-3ba41a4126d6)
+
+
+nou nu wilden we in de search ook de api data krijgen via de search als je naar een specifieke stad zoekt dat je de api info van die specifieke stad dat had ik eerder all klaar gemaakt daarvoor en het enige wat we daarvoor moeten veranderen is de results die we krijgen van de search in de fetchdbdata() te zetten dat doen we door fetchdbdata(results[0].city) hierbij zoekt hij de eerste beste city want de computer telt op vanaf 0.
+
+![image](https://github.com/user-attachments/assets/8c43e797-b478-45bb-b93c-3a2d2325d594)
+
+
+
+### haal database destinations op en zet het in de quizresults page
+
+hiervoor heb ik de database opgehaald zodat ik die kan veranderen naar een array waardoor ik daarna de math.random 1 set van de destinations collection kan pakken en die kan ik dan doorsturen naar de result page van de destination.
+
+![image](https://github.com/user-attachments/assets/da9b0c62-102f-461f-9882-4794441934f6)
+
+
+### maken van dynamic pages
+
+ik ben zelf ook nog bezig geweest met dynamic pages of meer rerouting van de database destinations
+oftewell je haald de database op en dan haal je naam op en dan gebruik je die om de 1ste city naam op te halen en die laat je dan zien via res.render en hierbij krijg je ook nog een nette routing door boven bij de app.get de city/cityName aan te roepen.
+
+![image](https://github.com/user-attachments/assets/cce1b390-c5ee-4faf-b9f9-13ce35dfa606)
+ 
+
+### haal de volledige destination op en zet het neer op de frontend
+
+voor de quizresult page heb ik ook nog alle destination data op moeten halen dit heb ik gedaan door de const aan te roepen van de server.js en dat te zetten op de frontend met <%- destinations -%> dan roep je alles aan van de database maar voor de frontend willen we meer de specifieke dingen aanroepen dat doen we door punt te gebruiken dus al zou ik de city naam willen weergeven doen we destinations.city en dat kan je gebruiken voor alles dat in de database staat.
+
+![image](https://github.com/user-attachments/assets/268c327c-4a6e-40f4-97c7-0d9f8bbf4316)
+
 
 
