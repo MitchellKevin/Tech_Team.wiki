@@ -45,6 +45,7 @@ wat is beter nav bar beneden of het boven houden maar dan een hamburgermenu?
 Deze week heb ik de wireframes afgemaakt. We hebben uiteindelijk niet gekozen voor rode accenten, omdat we op dit moment besloten hebben om niet toe te voegen dat je op onze site ook tickets kan kopen. Ook heb ik gekozen om rode accenten toch niet te doen, omdat dat te veel clasht met blauw en als accent straalt het niet goedkoop uit, maar als een noodgeval/belangrijk ding. Om een meer consistente look te geven hebben we nu lichte en donkere kleuren blauw. 
 
 Ik heb **alle** schermen gemaakt voor de prototype. Deze reden dat ik dit heb gedaan is zodat ik tijdens het programmeren niet hoef te priegelen met groottes.
+https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=zCmW3Rqbj9o1SMEr-1 
 
 Ik zat heel erg met het idee dat we een unieke site moesten hebben, maar na het overleggen met het groepje hebben we toch een meer basic design gekozen. Want dat oogt ook fijn en is makkelijker te navigeren voor gebruikers.
 ![tech-w5-5](https://github.com/user-attachments/assets/7ec9861f-36a0-4563-957b-916ab1e4ac11)
