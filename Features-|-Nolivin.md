@@ -34,13 +34,12 @@ na onze feedback sessie in de merkt we dat we op onze idee nog niet helemaal iet
 
 ![WhatsApp Image 2025-03-17 at 12 12 58](https://github.com/user-attachments/assets/194deb62-cf69-4f3b-85d6-e6ae0f0d1e58)
 
-na feedback van danny heb ik een duidelijke oplossing wat ik nog verder moet uitwerken.
+###  feedback 
 
-danny zijn feedback : 
-het is zeker matching maar ik zou de chat gedeelte laten en alleen laten zien hoe het matching werkte.
+Feedback van Danny:
+Het concept is zeker gebaseerd op matching, maar ik zou het chatgedeelte weglaten en alleen laten zien hoe het matchingsysteem werkt.
 
-
-daarnaast was ook bezig met het maken van de prototype van deze twee schermen : 
+Daarnaast was ik ook bezig met het maken van het prototype van deze twee schermen.
 
 ![Screenshot 2025-03-17 122029](https://github.com/user-attachments/assets/829532c2-8ae7-4e0a-aea8-cd55847f0a1c)
 
