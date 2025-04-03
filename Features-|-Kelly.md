@@ -91,6 +91,10 @@ Na een tijdje uitproberen was het mij eindelijk gelukt en ik heb een media query
 
 Ik heb ook button en scroll animations toegevoegd & hart klikbaar
 
+![image](https://github.com/user-attachments/assets/64ca25a4-50b8-4a88-8972-4408ffa80994)
+![image](https://github.com/user-attachments/assets/97ca73b1-fadd-402d-a1f7-f9d2752be571)
+
+
 **quiz resultaat pagina**
 
 Omdat ik een witte svg had gebruikt voor de achtergrond van de button, was het op deze pagina wel te zien omdat de background hier blauw was. Dit was ook niet een svg die in in de html nog kon aanpassen. Na een tijdje zoeken online zag ik een css filter generator en heb ik in de css de foto van de witte achtergrond kunnen veranderen naar de juiste kleur blauw. 
