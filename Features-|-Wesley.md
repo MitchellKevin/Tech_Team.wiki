@@ -59,7 +59,9 @@ Daarna wilden we de JSON-data doorsturen naar de frontend en de locatiepagina. D
 
 ![image](https://github.com/user-attachments/assets/b70c43f2-457b-43f7-803f-885d5166a1e0)
 
-Deze moet ook nog aangeroepen worden op de frontend-pagina zelf. Dat doen we door de dataString-variabele aan te roepen. Dat deed ik door middel van <%- dataString -%>. Hiermee roepen we de dataString aan, maar dat moet dan wel in een tekstelement zoals de <p> of <h1> element. Deze data gebruikt dus een unescaped text, maar vanwege dat het de API-data aanroept, zal de gebruiker zelf geen code in onze website kunnen zetten. Maar al zouden we een JSON-bestand hebben en dat overzetten in de database, dan is het handig om het te verwisselen naar een escaped text door de <%- te veranderen naar <%= .
+
+Deze moet ook nog aangeroepen worden op de frontend-pagina zelf. Dat doen we door de dataString-variabele aan te roepen. Dat deed ik door middel van <%- dataString -%>.
+Hiermee roepen we de dataString aan, maar dat moet dan wel in een tekstelement zoals de <p> of <h1> element. Deze data gebruikt dus een unescaped text, maar vanwege dat het de API-data aanroept, zal de gebruiker zelf geen code in onze website kunnen zetten. Maar al zouden we een JSON-bestand hebben en dat overzetten in de database, dan is het handig om het te verwisselen naar een escaped text door de <%- te veranderen naar <%= .
 
 ![image](https://github.com/user-attachments/assets/d63a9ceb-f38e-4ad0-97aa-fd6cd406cbad)
  
