@@ -6,6 +6,12 @@ Daarnaast hadden we ook nog een paar andere ideen zoals een netflix film/serie m
  
 ### Oefenopdrachten
 
+### job stories
+
+* Wanneer ik met mijn werk naar het buitenland ga en ik heb een dag vrij,ik wil graag snel zien wat er leuk is in de buurt, de uitkomst is met behulp van de locatie dichtbijzijnde locatie's vinden.
+* Wanneer ik toch iets anders daar wil doen dan ik had ingeplanned, wil ik graag snel zien wat er in daar te doen is, de uitkomst is met behulp van de data meerdere plekken in de stad laten zien.
+* wanneer ik geen idee heb waar ik naartoe wil gaan, wil ik graag locaties voor me krijgen, de uitkomst is dat met behulp van de algoritme een leuke locatie vinden om naartoe te gaan.
+
 ### Oriënteren
 
 ## Week 4
