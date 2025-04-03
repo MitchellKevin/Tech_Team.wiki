@@ -181,11 +181,17 @@ Het aantal vragen is verminderd van 10 naar 6 om de quiz korter en fijner te mak
 
 - Ik heb een progress bar toegevoegd, zodat gebruikers kunnen zien hoe ver ze zijn in de quiz.
 
+![image](https://github.com/user-attachments/assets/b35fcccf-fed2-4ee2-8d77-31f1353b4999)
+
+
 
 ## Detailpagina
 - Ik heb de API-data goed gestyled en verwerkt in de detailpagina, zodat de informatie netjes en overzichtelijk wordt weergegeven.
 
 - Alles is zo gebouwd dat het goed werkt op verschillende pagina’s en dat de layout netjes blijft, ongeacht hoeveel data er wordt geladen.
+
+![image](https://github.com/user-attachments/assets/b50ac03c-9654-41d5-996e-c098fc9fb813)
+
 
 ## Matchingpagina
 Ik heb de code van de back-enders aangepast en gestyled zodat het beter werkte binnen de front-end.
