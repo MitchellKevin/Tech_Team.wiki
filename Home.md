@@ -1,5 +1,5 @@
 # Project Tech
-## about
+## About
 Onze website helpt studenten die willen reizen in Europa door hen te matchen met steden die passen bij hun voorkeuren en interesses. Op basis van de ingevoerde voorkeuren krijgen ze een stad toegewezen, samen met alle relevante informatie zoals bezienswaardigheden, lokale activiteiten en nuttige tips, zodat ze hun reis optimaal kunnen plannen.
 
 ## How to Build
@@ -120,4 +120,47 @@ Het platform moet visueel aantrekkelijk en motiverend zijn voor studenten(M)
 https://www.figma.com/design/9XZ5JShhz0e9HEBxcK3cho/tech-project?node-id=128-2&t=BLNKrR1KTc5B25ri-1
 
 ![stylesheet](https://github.com/user-attachments/assets/e13df254-b70c-465f-9713-fd65b14f762e)
+
+### Functies
+**Quiz**
+
+Hier kan je de quiz doen en na het doen van de quiz krijg je een stad toegewezen!
+
+![Schermafbeelding 2025-04-03 225838](https://github.com/user-attachments/assets/b63fd302-aac5-4c9c-ba17-7ccca3992103)
+
+
+**Aanbevolen Grid**
+
+![Schermafbeelding 2025-04-03 231652](https://github.com/user-attachments/assets/579b9d42-37e3-4c9a-9211-d02299441e52)
+
+**Vrienden toevoegen**
+
+Je kan vrienden die soortgelijke interesses hebben toevoegen 
+
+![Schermafbeelding 2025-04-03 232606](https://github.com/user-attachments/assets/fa0dfbbc-bbd4-4e6f-b17f-fe28ca3c883c)
+
+**Favorieten**
+Als je een stad heb toegevoegd als favoriet dan kan je die terugvinden in je account
+
+![Schermafbeelding 2025-04-03 232733](https://github.com/user-attachments/assets/e99def9c-1ea5-4844-b971-adc1e4267ce3)
+![Schermafbeelding 2025-04-03 232931](https://github.com/user-attachments/assets/d0155f6d-219b-45fe-945b-79a6a589b987)
+
+
+**Zoekbalk**
+
+![image](https://github.com/user-attachments/assets/0b1a8c5c-ff0c-40ab-9780-52a5ff0e818f)
+
+
+**Dynamische pagina's**
+* evenementen zien
+
+![image](https://github.com/user-attachments/assets/ac29bcf7-8937-4d4e-985e-fbe155313970)
+
+
+**Account**
+* Wachtwoord wijzigen 
+* Account verwijderen
+
+![image](https://github.com/user-attachments/assets/1afb50a0-699d-4157-a71c-f98498fc0110)
+
 
